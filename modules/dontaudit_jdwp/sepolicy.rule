@@ -1,0 +1,1 @@
+dontaudit domain su unix_stream_socket connectto

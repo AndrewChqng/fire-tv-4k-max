@@ -1,0 +1,3 @@
+persist.traced.enable=0
+dalvik.vm.dex2oat-minidebuginfo=false
+dalvik.vm.minidebuginfo=false

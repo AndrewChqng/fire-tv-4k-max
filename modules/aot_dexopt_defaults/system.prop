@@ -1,0 +1,7 @@
+pm.dexopt.boot=speed-profile
+pm.dexopt.first-boot=speed-profile
+pm.dexopt.inactive=speed-profile
+pm.dexopt.install-bulk-downgraded=speed-profile
+pm.dexopt.install-bulk-secondary=speed-profile
+pm.dexopt.install-bulk-secondary-downgraded=speed-profile
+pm.dexopt.install-fast=speed-profile

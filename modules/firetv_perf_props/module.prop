@@ -1,0 +1,6 @@
+id=firetv_perf_props
+name=Fire TV Perf Props
+version=v1.0
+versionCode=1
+author=AndrewChqng
+description=Disables Perfetto tracing and ART minidebuginfo while keeping logcat enabled.

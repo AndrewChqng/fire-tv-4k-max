@@ -1,0 +1,6 @@
+id=dontaudit_jdwp
+name=DontAudit JDWP Socket
+version=1.0
+versionCode=1
+author=AndrewChqng
+description=Suppresses SELinux audit spam for ADB-JDWP probing @jdwp-control while keeping Enforcing active.

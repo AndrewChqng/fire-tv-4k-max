@@ -1,0 +1,6 @@
+id=aot_dexopt_defaults
+name=AOT Dexopt Defaults
+version=v1.0
+versionCode=1
+author=andrewchqng
+description=Set non-AOT pm.dexopt defaults to speed-profile
